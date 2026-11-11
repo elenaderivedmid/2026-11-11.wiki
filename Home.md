@@ -11,3 +11,7 @@ Welcome to the 2026-11-11 wiki!
 **сделать текст жирным** - **звездочки с двухсторон**
 
 [это текст ссылки](https://yandex.ru)
+
+картинка ![alt](https://habrastorage.org/getpro/moikrug/uploads/company/548/669/435/logo/big_586e9aeb81f9123e31337c951432b4ba.png)
+
+| -- | -- |
